@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memórias com Mãe - Dia das Mães</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=WindSong:wght@400;500&family=Dancing+Script:wght@400;700&family=Quicksand:wght@300;400;500;600&family=Caveat:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- Container principal -->
+    <div class="container">
+        <h1 id="frase"></h1>
+        <img id="imagem" src="" alt="Nossas memórias" onclick="proximaFoto()">
+        
+        <!-- Botão de carta especial -->
+        <div class="message-button" onclick="abrirPresente()">
+            <span class="gift-icon">🎁</span>
+            <span class="message-text">Carta Especial</span>
+            <span class="gift-icon">✨</span>
+        </div>
+        
+        <!-- Botão de memórias -->
+        <div class="memory-button" onclick="proximaFoto()">
+            <div class="button-icon"></div>
+            <span class="button-text">Próximo momento especial</span>
+            <div class="sparkle"></div>
+        </div>
+        
+        <div class="counter" id="contador"></div>
+    </div>
+    
+    <!-- Modal do presente realista -->
+    <div id="presenteModal" class="presente-modal">
+        <div class="presente-container">
+            <!-- Caixa do presente realista -->
+            <div class="gift-box" id="giftBox">
+                <div class="gift-lid" id="giftLid"></div>
+                <div class="gift-body">
+                    <div class="gift-ribbon-h"></div>
+                    <div class="gift-ribbon-v"></div>
+                    <div class="gift-bow-left"></div>
+                    <div class="gift-bow-right"></div>
+                    <div class="gift-bow-center"></div>
+                </div>
+            </div>
+            
+            <!-- Carta no formato de papel -->
+            <div class="letter-paper" id="letterCard">
+                <div class="letter-envelope">
+                    <div class="letter-flap"></div>
+                </div>
+                <div class="letter-content-scroll">
+                    <div class="letter-header-paper">
+                        <div class="decorative-line"></div>
+                        <div class="letter-title">Querida Mãe,</div>
+                        <div class="decorative-line"></div>
+                    </div>
+                    <div class="letter-text">
+                        <p>Você é a pessoa mais especial da minha vida.</p>
+                        <p>Cada momento ao seu lado é um tesouro que guardo no coração.</p>
+                        <p>Obrigada por todo amor, carinho e dedicação.</p>
+                        <p>Você é minha inspiração e meu porto seguro.</p>
+                        <p>Que possamos criar muitas memórias felizes juntas.</p>
+                        <p class="letter-signature">Com todo meu amor,</p>
+                        <p class="letter-signature-name">Manu ❤️</p>
+                    </div>
+                </div>
+                <button class="close-letter" onclick="fecharPresente()">Fechar</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="index.js"></script>
+</body>
+</html>
